@@ -8,7 +8,8 @@
     "dev": "node --env-file=.env ./node_modules/gulp/bin/gulp.js",
     "product": "gulp product --product",
     "delDist": "gulp delDist --delDist",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "npm run product && npx gh-pages -d dist"
   },
   "repository": {
     "type": "git",
@@ -28,6 +29,7 @@
   "devDependencies": {
     "browser-sync": "^3.0.4",
     "del": "^8.0.0",
+    "gh-pages": "^6.3.0",
     "gulp": "^5.0.1",
     "gulp-autoprefixer": "^10.0.0",
     "gulp-clean-css": "^4.3.0",

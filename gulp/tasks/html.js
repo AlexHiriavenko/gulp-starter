@@ -13,7 +13,7 @@ export const html = () => {
     return app.gulp.src(app.path.src.html)
     .pipe(app.plugins.plumber(app.plugins.notify.onError())) 
      .pipe(fileinclude())
-     .pipe(app.plugins.replace(/@img\//g, './dist/img/'))
+     .pipe(app.plugins.replace(/@img\//g, './img/'))
      .pipe(app.plugins.if(app.isProduct,
           versionNumber({
           'value': '%DT%',
