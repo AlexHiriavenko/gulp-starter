@@ -1,0 +1,6 @@
+@use "reset";
+@use "variables" as *; // временно можно as * для совместимости
+@use "mixins" as *;
+@use "sections-blocks";
+
+// здесь мы ничего не пишем, стили писать в /sections&blocks например /sections&blocks/header.scss
